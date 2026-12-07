@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { SERVICE_OFFERINGS } from '../data/content';
 import { ServiceOffering } from '../types';
 import { Check, ArrowUpRight, Film, Globe, Users, Newspaper, Play, Radio, MapPin } from 'lucide-react';
+import cinemaScreensImg from '../assets/images/cinema_screens_showcase_1793085963006.jpg';
 
 interface ServicesNetworkProps {
   onSelectServiceForPlan: (serviceId: string) => void;
@@ -63,7 +64,7 @@ export const ServicesNetwork: React.FC<ServicesNetworkProps> = ({
           <div className="mb-12 bg-white rounded-2xl border border-sky-200 overflow-hidden shadow-md grid grid-cols-1 lg:grid-cols-12">
             <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full">
               <img
-                src="/src/assets/images/cinema_screens_showcase_1793085963006.jpg"
+                src={cinemaScreensImg}
                 alt="3,000+ Cinema Screens Nationwide in PVR INOX, Cinepolis"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"

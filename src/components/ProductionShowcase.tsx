@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Mic, Camera, Package, Film, Smartphone, UserCheck, ArrowRight, Video } from 'lucide-react';
+import videoStudioImg from '../assets/images/video_production_studio_1793085962648.jpg';
 
 interface ProductionShowcaseProps {
   onOpenContact: (formatName?: string) => void;
@@ -117,7 +118,7 @@ export const ProductionShowcase: React.FC<ProductionShowcaseProps> = ({ onOpenCo
           <div className="lg:col-span-7 space-y-6">
             <div className="relative rounded-2xl overflow-hidden border border-sky-200 shadow-lg bg-slate-900 group">
               <img
-                src="/src/assets/images/video_production_studio_1793085962648.jpg"
+                src={videoStudioImg}
                 alt="Ramay Entertainment Video Production Studio, Podcasts, Brand Shoots and Ad Films"
                 className="w-full aspect-[16/9] object-cover group-hover:scale-102 transition-transform duration-500"
                 referrerPolicy="no-referrer"
