@@ -223,3 +223,94 @@ export const WHY_CHOOSE_US_POINTS = [
     desc: 'Deliver a unified brand voice across digital websites, cinema screens, print media, social feeds, and live business summits.'
   }
 ];
+
+export interface KeyServiceItem {
+  id: string;
+  number: string;
+  category: string;
+  title: string;
+  summary: string;
+  deliverables: string[];
+}
+
+export const KEY_SERVICES: KeyServiceItem[] = [
+  {
+    id: 'podcast-production',
+    number: '01',
+    category: 'Studio Production',
+    title: 'Professional Podcast Production',
+    summary: '2-Camera Setup | Professional Lights & Mics | Anchor | Script | Shoot | Editing | Teaser | Intro/Outro',
+    deliverables: [
+      '2-Camera Setup',
+      'Professional Lights & Mics',
+      'Anchor & Script Support',
+      'Shoot, Editing, Teaser & Intro/Outro'
+    ]
+  },
+  {
+    id: 'ai-3d-website',
+    number: '02',
+    category: 'Web & Interactive',
+    title: 'AI-Powered 3D Website Development',
+    summary: 'Premium Interactive Websites | AI Integration | Lead Generation | Modern UI/UX',
+    deliverables: [
+      'Premium Interactive Websites',
+      'AI Integration',
+      'Lead Generation Architecture',
+      'Modern UI/UX Design'
+    ]
+  },
+  {
+    id: 'ai-agent-automation',
+    number: '03',
+    category: 'Intelligent Workflows',
+    title: 'AI Agent Automation',
+    summary: 'AI Customer Support | Lead Management | Enquiry Automation | Follow-ups | Business Automation',
+    deliverables: [
+      'AI Customer Support',
+      'Lead Management',
+      'Enquiry Automation & Follow-ups',
+      'End-to-End Business Automation'
+    ]
+  },
+  {
+    id: 'ai-search-ranking',
+    number: '04',
+    category: 'AEO & GEO Discovery',
+    title: 'AI Search Ranking',
+    summary: 'Get your brand positioned for modern AI-driven discovery across ChatGPT | Google Gemini | Claude | Perplexity | Grok & More through AEO, GEO, AI Search Optimization & Strategic PR.',
+    deliverables: [
+      'ChatGPT, Google Gemini & Claude Positioning',
+      'Perplexity, Grok & Modern AI Discovery',
+      'AEO & GEO Optimization',
+      'AI Search Optimization & Strategic PR'
+    ]
+  },
+  {
+    id: 'ai-reels-video',
+    number: '05',
+    category: 'Short-Form & Brand Video',
+    title: 'AI Reels & Video Marketing',
+    summary: 'AI Reels | Brand Videos | Founder Branding | Creative Content | Social Media Growth',
+    deliverables: [
+      'AI Reels & Brand Videos',
+      'Founder Branding',
+      'Creative Content Pipelines',
+      'Social Media Growth'
+    ]
+  },
+  {
+    id: 'meta-whatsapp-marketing',
+    number: '06',
+    category: 'Performance & Direct Reach',
+    title: 'Meta Ads & WhatsApp Marketing',
+    summary: 'Meta Ads | Lead Generation | Retargeting | WhatsApp Bulk Messaging | Customer Communication | Verification Support',
+    deliverables: [
+      'Meta Ads & Retargeting',
+      'Lead Generation Funnels',
+      'WhatsApp Bulk Messaging & Communication',
+      'Business Verification Support'
+    ]
+  }
+];
+

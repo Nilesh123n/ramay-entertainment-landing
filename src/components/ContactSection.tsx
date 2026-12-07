@@ -263,6 +263,12 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all bg-white"
                     >
                       <option value="Integrated Pan-India Media Network">Integrated Pan-India Media Network (All Channels)</option>
+                      <option value="Professional Podcast Production">Professional Podcast Production</option>
+                      <option value="AI-Powered 3D Website Development">AI-Powered 3D Website Development</option>
+                      <option value="AI Agent Automation">AI Agent Automation</option>
+                      <option value="AI Search Ranking">AI Search Ranking (AEO & GEO)</option>
+                      <option value="AI Reels & Video Marketing">AI Reels & Video Marketing</option>
+                      <option value="Meta Ads & WhatsApp Marketing">Meta Ads & WhatsApp Marketing</option>
                       <option value="Cinema Advertising (3000+ Screens)">Cinema Advertising (3,000+ Screens - PVR/INOX/Cinepolis)</option>
                       <option value="Digital PR & 350+ Media Websites">Digital PR & 350+ Media Websites</option>
                       <option value="JioHotstar Commercials (PIN-Targeted)">JioHotstar Brand Commercials (PIN-Targeted)</option>

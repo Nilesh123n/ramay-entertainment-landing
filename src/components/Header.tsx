@@ -38,6 +38,12 @@ export const Header: React.FC<HeaderProps> = ({ onOpenContact, onOpenPitchDeck }
         {/* Zone 2: 4-5 Clean single-line text navigation links */}
         <nav className="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
           <button
+            onClick={() => scrollTo('key-services')}
+            className="hover:text-sky-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer text-left"
+          >
+            Key Services
+          </button>
+          <button
             onClick={() => scrollTo('services')}
             className="hover:text-sky-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer text-left"
           >
@@ -48,12 +54,6 @@ export const Header: React.FC<HeaderProps> = ({ onOpenContact, onOpenPitchDeck }
             className="hover:text-sky-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer text-left"
           >
             Video Production
-          </button>
-          <button
-            onClick={() => scrollTo('planner')}
-            className="hover:text-sky-600 transition-colors whitespace-nowrap shrink-0 cursor-pointer text-left"
-          >
-            Campaign Planner
           </button>
           <button
             onClick={() => scrollTo('about')}
@@ -101,6 +101,12 @@ export const Header: React.FC<HeaderProps> = ({ onOpenContact, onOpenPitchDeck }
       {/* Mobile Menu Dropdown */}
       {mobileMenuOpen && (
         <div className="lg:hidden border-b border-sky-100 bg-white px-4 pt-3 pb-6 space-y-3 shadow-lg">
+          <button
+            onClick={() => scrollTo('key-services')}
+            className="block w-full text-left py-2 text-sm font-medium text-slate-700 hover:text-sky-600"
+          >
+            Our Key Services
+          </button>
           <button
             onClick={() => scrollTo('services')}
             className="block w-full text-left py-2 text-sm font-medium text-slate-700 hover:text-sky-600"

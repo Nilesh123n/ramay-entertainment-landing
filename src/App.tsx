@@ -6,6 +6,7 @@
 import React, { useState } from 'react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
+import { KeyServices } from './components/KeyServices';
 import { ServicesNetwork } from './components/ServicesNetwork';
 import { ProductionShowcase } from './components/ProductionShowcase';
 import { CampaignPlanner } from './components/CampaignPlanner';
@@ -66,7 +67,12 @@ export default function App() {
           }}
         />
 
-        {/* 2. Services Network - 9 Media Distribution Channels */}
+        {/* 2. Our Key Services */}
+        <KeyServices
+          onOpenContact={handleOpenContactWithService}
+        />
+
+        {/* 3. Services Network - 9 Media Distribution Channels */}
         <ServicesNetwork
           onSelectServiceForPlan={handleSelectServiceForPlan}
           onOpenContact={handleOpenContactWithService}
